@@ -1,0 +1,104 @@
+# Pool Project Portal
+
+A multi-tenant customer portal designed for residential pool projects, connecting **Sales → Design → Permit → Build → Startup/Warranty** in one clean, branded experience. Built for speed, automation, and easy white-label customization.
+
+---
+
+## ✨ Highlights
+
+- Centralized hub for customers and internal teams  
+- Two-way communication via **in-app feed + SMS + email + push**  
+- Multi-tenant structure with white-label branding per builder  
+- Web, PWA, and native app builds (via Capacitor)  
+- Modern stack: **Next.js + Firebase + Twilio + SendGrid + Stripe**
+
+---
+
+## 🏗️ Architecture
+
+- **Frontend:** Next.js + Tailwind CSS (web + PWA)
+- **Backend:** Firebase (Auth, Firestore, Storage, Functions)
+- **Comms:** Twilio (SMS), SendGrid (Email), FCM/OneSignal (Push)
+- **Payments:** Stripe
+- **Docs/Signatures:** Dropbox Sign or DocuSign (optional)
+- **CI/CD:** GitHub Actions + Firebase Hosting
+
+---
+
+## 🧩 Core Concepts
+
+### Stages & Tasks
+Projects progress through structured stages:
+**Sales → Design → Permit → Dig/Build → Startup/Warranty**  
+Each stage contains tasks, owners, and automated transitions.
+
+### Messaging & Updates
+Unified threads for:
+- **Updates:** progress posts from staff/system  
+- **Messages:** two-way SMS/email synced to the app  
+All messages include deep links back to the portal.
+
+### Multi-Tenant Support
+Each builder has:
+- Unique branding (logo, colors, domain)
+- Scoped data and roles (Customer, Sales, Designer, PM, Admin)
+- Tenant-based Firebase security rules
+
+---
+
+## 🗃️ Data Model (Firestore)
+
+Main collections:
+- `tenants`, `users`, `customers`, `projects`
+- `stages`, `tasks`, `updates`, `messages`, `files`
+- `invoices`, `approvals`, `appointments`
+
+Indexes and security rules enforce tenant isolation.
+
+---
+
+## 🔐 Security
+
+- Firebase Auth with passwordless login (magic links)
+- Custom claims for tenant and role
+- Signed URLs for file access
+- Opt-in/opt-out for notifications
+- Audit trail for status changes
+
+---
+
+## 🚦 Roadmap
+
+**Milestone A – MVP**
+- Project + stage tracking  
+- File upload  
+- Customer invite and login  
+- Messaging and updates feed  
+
+**Milestone B – Automations & Payments**
+- Stripe integration  
+- SLAs, reminders, and status alerts  
+
+**Milestone C – Native App**
+- Capacitor builds for iOS/Android  
+- Push and deep-link integration  
+
+**Milestone D – Integrations**
+- Calendar sync  
+- E-signature  
+- Optional PremierBuild integration  
+
+---
+
+## ⚙️ Setup
+
+### Requirements
+- Node 18+ and **pnpm**
+- Firebase CLI
+- Stripe, Twilio, and SendGrid accounts (optional for dev)
+
+### Install
+```bash
+git clone <repo-url>
+cd pool-project-portal
+pnpm install
