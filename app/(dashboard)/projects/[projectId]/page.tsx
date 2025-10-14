@@ -22,7 +22,7 @@ export default function ProjectOverview({ params }: { params: { projectId: strin
       <div className="space-y-6">
         <div className="rounded-3xl border border-brand-200 bg-brand-50 px-6 py-4 text-sm text-brand-700">
           <p>
-            Stage automations summarize here. Visit the <Link className="font-semibold underline" href={`/projects/${params.projectId}/stage`}>
+            Stage automations summarize here. Visit the <Link className="font-semibold underline" href={`/(dashboard)/projects/${params.projectId}/stage`}>
               stage detail view
             </Link> to manage templates, SLAs, and notifications.
           </p>

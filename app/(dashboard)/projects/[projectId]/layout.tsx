@@ -25,7 +25,7 @@ export default function ProjectLayout({
 
   return (
     <div className="space-y-6">
-      <Link href="/projects" className="inline-flex items-center gap-2 text-sm text-slate-500">
+      <Link href="/(dashboard)/projects" className="inline-flex items-center gap-2 text-sm text-slate-500">
         <ArrowLeftIcon className="h-4 w-4" /> Back to projects
       </Link>
       <div className="rounded-3xl bg-white p-6 shadow-sm">

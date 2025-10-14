@@ -22,7 +22,7 @@ export default function Home() {
             <ArrowRightIcon className="ml-2 h-5 w-5" />
           </Link>
           <Link
-            href="/projects"
+            href="/(dashboard)/projects"
             className="inline-flex items-center justify-center rounded-xl border border-brand-200 px-6 py-3 text-base font-semibold text-brand-600 hover:border-brand-300 hover:bg-brand-50"
           >
             Continue to dashboard
