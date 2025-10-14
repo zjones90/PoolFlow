@@ -1,12 +1,49 @@
 # Pool Project Portal App
 
-This repository contains the design and build plan for the Pool Project Portal app.
+PoolFlow is a Next.js + Tailwind tenant-aware portal that brings every homeowner project touchpoint into a single workspace. It follows the implementation guidance captured in [`docs/plan_summary.md`](./docs/plan_summary.md).
 
-## 📄 App Plan
-You can view the full build outline here:  
-[📘 AppPlan.pdf](./docs/AppPlan.pdf)
+## 🏗️ Tech Stack
+- Next.js 14 (App Router) with React 18 and TypeScript
+- Tailwind CSS for responsive design and theme extensions
+- Firebase client SDK placeholder for future auth/storage integrations
+- Headless UI & Heroicons for accessible UI primitives
 
-## 🚧 Next Steps
-- Use the plan above as a guide to start the project structure.  
-- Begin with `/src` for code, `/docs` for documentation.  
-- Add a `plan_summary.md` file next to the PDF with the main points from the plan.
+## 📂 Project Structure
+```
+app/                 # App Router routes
+  (dashboard)/       # Authenticated workspace experience
+  invite/            # Magic link request flow
+src/
+  components/        # UI building blocks & shared widgets
+  data/              # Mock Firestore collections powering the demo
+  lib/               # Client-side helpers and context providers
+public/              # PWA manifest & static assets
+```
+
+## 🚀 Getting Started
+Install dependencies and launch the local dev server:
+
+```bash
+npm install
+npm run dev
+```
+
+The app boots on [http://localhost:3000](http://localhost:3000) with mocked tenant data so you can click through projects, stage timelines, messaging, files, appointments, invoices, and reports without configuring a backend.
+
+## ✅ Testing & QA
+This repo ships as a frontend-only demo, so the primary automated check is linting via the Next.js/ESLint toolchain. Run it any time you want to verify the project before committing or opening a pull request:
+
+```bash
+npm run lint
+```
+
+When you are ready to verify the production build output, compile the app with:
+
+```bash
+npm run build
+```
+
+The compiled output can be served locally with `npm run start` for an additional smoke test.
+
+## 📱 PWA Ready
+The manifest and baseline styling prepare the portal for PWA distribution and future Capacitor native shells.

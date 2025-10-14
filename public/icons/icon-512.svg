@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">PoolFlow Icon 512</title>
+  <desc id="desc">Large format version of the PoolFlow ripple mark.</desc>
+  <defs>
+    <linearGradient id="grad" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#grad)" />
+  <g fill="none" stroke="#ffffff" stroke-width="26" stroke-linecap="round">
+    <path d="M120 244c64-48 208-48 272 0" />
+    <path d="M148 292c52-40 160-40 212 0" opacity="0.85" />
+    <path d="M176 340c40-34 120-34 160 0" opacity="0.7" />
+  </g>
+</svg>
