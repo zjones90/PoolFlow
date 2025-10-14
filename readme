@@ -21,12 +21,29 @@ public/              # PWA manifest & static assets
 ```
 
 ## 🚀 Getting Started
+Install dependencies and launch the local dev server:
+
 ```bash
 npm install
 npm run dev
 ```
 
-The default view exposes mocked tenant data so you can click through projects, stage timelines, messaging, files, appointments, invoices, and reports without configuring a backend.
+The app boots on [http://localhost:3000](http://localhost:3000) with mocked tenant data so you can click through projects, stage timelines, messaging, files, appointments, invoices, and reports without configuring a backend.
+
+## ✅ Testing & QA
+This repo ships as a frontend-only demo, so the primary automated check is linting via the Next.js/ESLint toolchain. Run it any time you want to verify the project before committing or opening a pull request:
+
+```bash
+npm run lint
+```
+
+When you are ready to verify the production build output, compile the app with:
+
+```bash
+npm run build
+```
+
+The compiled output can be served locally with `npm run start` for an additional smoke test.
 
 ## 📱 PWA Ready
 The manifest and baseline styling prepare the portal for PWA distribution and future Capacitor native shells.
