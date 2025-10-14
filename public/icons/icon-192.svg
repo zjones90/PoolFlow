@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" role="img" aria-labelledby="title desc">
+  <title id="title">PoolFlow Icon 192</title>
+  <desc id="desc">A simple stylised pool ripple representing the PoolFlow portal.</desc>
+  <defs>
+    <linearGradient id="grad" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="36" fill="url(#grad)" />
+  <g fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round">
+    <path d="M48 92c24-18 72-18 96 0" />
+    <path d="M56 112c20-16 60-16 80 0" opacity="0.85" />
+    <path d="M64 132c16-14 48-14 64 0" opacity="0.7" />
+  </g>
+</svg>
